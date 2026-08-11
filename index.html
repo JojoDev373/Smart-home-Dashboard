@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Home</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #0b1020;
+            color: white;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 40px auto;
+            padding: 30px;
+        }
+
+        h1 {
+            text-align: center;
+            margin-bottom: 10px;
+        }
+
+        .welcome {
+            text-align: center;
+            color: #aaa;
+            margin-bottom: 30px;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+        }
+
+        .card {
+            background: #151c32;
+            padding: 25px;
+            border-radius: 15px;
+            text-align: center;
+        }
+
+        .card h2 {
+            margin-top: 0;
+        }
+
+        button {
+            padding: 10px 20px;
+            margin: 5px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+
+        .on {
+            background: #ffd84d;
+        }
+
+        .off {
+            background: #555;
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>🏠 Smart Home</h1>
+        <p class="welcome">Welcome back to your smart home</p>
+
+        <div class="cards">
+
+            <div class="card">
+                <h2>💡 Lights</h2>
+                <p>Living Room</p>
+                <button class="on">ON</button>
+                <button class="off">OFF</button>
+            </div>
+
+            <div class="card">
+                <h2>🌡️ Climate</h2>
+                <p>Temperature: 24°C</p>
+                <p>Comfortable</p>
+            </div>
+
+            <div class="card">
+                <h2>🛡️ Security</h2>
+                <p>Home Security</p>
+                <button class="on">SECURE</button>
+            </div>
+
+            <div class="card">
+                <h2>⚡ Energy</h2>
+                <p>Energy Usage: 65%</p>
+                <p>Saving Energy</p>
+            </div>
+
+            <div class="card">
+                <h2>⚙️ Settings</h2>
+                <p>Smart Home Settings</p>
+                <button class="off">Settings</button>
+            </div>
+
+        </div>
+
+    </div>
+
+</body>
+</html>
